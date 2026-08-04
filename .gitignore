@@ -13,3 +13,9 @@
 # Datasource local storage ignored files
 /dataSources/
 /dataSources.local.xml
+
+/.run/
+/.idea/
+/obj/
+/bin/
+/*.user
